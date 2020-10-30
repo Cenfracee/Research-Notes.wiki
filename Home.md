@@ -1,3 +1,3 @@
 Welcome to the Research-Notes wiki!
 
-[Mineral exploration project - Palladium](https://github.com/Cenfracee/Research-Notes/wiki/Palladium)
+[Mineral exploration project](https://github.com/Cenfracee/Research-Notes/wiki/Precious-metal-exploration)
