@@ -1,0 +1,1 @@
+[Palladium info sheet](https://www.rsc.org/periodic-table/element/46/palladium#:~:text=is%20non%2Dtoxic.-,Natural%20abundance,of%20copper%20and%20zinc%20refining.)
