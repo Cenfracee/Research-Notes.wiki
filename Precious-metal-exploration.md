@@ -9,6 +9,7 @@ Palladium has been found uncombined in nature, in Brazil, but most is found in s
 ### Suitable methods for mineral characterization
  *Using a crude Test Kit before moving to more expensive methods is advisable*<br>
  - AAS - Atomic Absorption Spectroscopy  - Most suitable for quantitative analysis
+ - XRF analizer
  - Raman spectroscopy
 
  #### Test kits
